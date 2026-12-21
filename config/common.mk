@@ -277,6 +277,9 @@ $(call inherit-product, vendor/voltage/fonts/fonts.mk)
 # Inherit SystemUI Clocks if they exist
 $(call inherit-product-if-exists, vendor/SystemUIClocks/vendor/vendor-vendor.mk)
 
+# Inherit Prism Studio if present
+$(call inherit-product-if-exists, vendor/auroraos/prism-studio/product.mk)
+
 # Audio
 $(call inherit-product, vendor/voltage/audio/audio.mk)
 

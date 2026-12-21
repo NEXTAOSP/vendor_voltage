@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
+# PrismEngine system theme staging directory. The privileged Studio is not uid 1000,
+# so /data/system is not writable by DAC; create the pinned directory here and let
+# SELinux restrict which domains may read/write the staged assets.
+on post-fs-data
+    mkdir /data/system/prism 0777 system system
+    restorecon_recursive /data/system/prism

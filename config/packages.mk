@@ -6,7 +6,7 @@ PRODUCT_PACKAGES += \
     Etar \
     ThemePicker \
     ThemesStub \
-    Jellyfish \
+    FeatherBrowser \
     LogViewer \
     Gramophone \
     VoltageCrimson \

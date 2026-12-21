@@ -25,17 +25,6 @@ android_app_import {
 }
 
 android_app_import {
-    name: "Jellyfish",
-    apk: "Jellyfish/Jellyfish.apk",
-    certificate: "platform",
-    product_specific: true,
-    optional_uses_libs: [
-        "androidx.window.extensions",
-        "androidx.window.sidecar",
-    ],
-}
-
-android_app_import {
     name: "VoltageCrimson",
     apk: "VoltageCrimson/VoltageCrimson.apk",
     presigned: true,

@@ -7,6 +7,7 @@ PRODUCT_PACKAGES += \
     ThemePicker \
     ThemesStub \
     FeatherBrowser \
+    AxSandbox \
     LogViewer \
     Gramophone \
     VoltageCrimson \
@@ -35,6 +36,17 @@ endif
 # BtHelper
 PRODUCT_PACKAGES += \
     BtHelper
+
+# NEXTAOSP: CatShare (with LocalSend) & Avium Moments / Notes
+ifneq ($(wildcard packages/apps/CatShare/Android.bp),)
+PRODUCT_PACKAGES += CatShare
+endif
+ifneq ($(wildcard prebuilts/Starmoment/Android.bp),)
+PRODUCT_PACKAGES += Starmoment
+endif
+ifneq ($(wildcard prebuilts/Note/Android.bp),)
+PRODUCT_PACKAGES += Note
+endif
 
 # Extra tools in Voltage
 PRODUCT_PACKAGES += \

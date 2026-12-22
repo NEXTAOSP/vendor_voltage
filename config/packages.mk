@@ -7,6 +7,7 @@ PRODUCT_PACKAGES += \
     ThemePicker \
     ThemesStub \
     FeatherBrowser \
+    AxSandbox \
     LogViewer \
     Gramophone \
     VoltageCrimson \

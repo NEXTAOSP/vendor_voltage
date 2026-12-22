@@ -288,5 +288,9 @@ PRODUCT_PACKAGES += \
     custom_charger_animation \
     custom_charger_animation_vendor
 
+# Recovery fastbootd
+PRODUCT_PACKAGES += \
+    fastbootd
+
 # Include extra packages
 include vendor/voltage/config/packages.mk
